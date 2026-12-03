@@ -18,6 +18,20 @@ export function Projects() {
               <h3>{p.title}</h3>
               <p>{p.description[lang]}</p>
               <Chips items={p.tags} />
+              {p.links && (
+                <div className="proj-links">
+                  {p.links.live && (
+                    <a href={p.links.live} target="_blank" rel="noopener noreferrer">
+                      {t.viewSite} ↗
+                    </a>
+                  )}
+                  {p.links.code && (
+                    <a href={p.links.code} target="_blank" rel="noopener noreferrer">
+                      {t.viewCode} ↗
+                    </a>
+                  )}
+                </div>
+              )}
             </article>
           ))}
         </div>

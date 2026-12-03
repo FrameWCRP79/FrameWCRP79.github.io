@@ -18,6 +18,7 @@ export interface Project {
   title: string;
   description: Localized;
   tags: string[];
+  links?: { live?: string; code?: string };
 }
 
 export interface SkillGroup {
@@ -66,6 +67,8 @@ export const ui = {
     ],
     experienceTitle: "Experience",
     projectsTitle: "Selected projects",
+    viewSite: "View site",
+    viewCode: "Source code",
     skillsTitle: "Skills",
     certificatesTitle: "Certificates",
     educationTitle: "Education",
@@ -110,6 +113,8 @@ export const ui = {
     ],
     experienceTitle: "ประสบการณ์ทำงาน",
     projectsTitle: "ผลงานที่เลือกมา",
+    viewSite: "ดูเว็บไซต์",
+    viewCode: "ดูโค้ด",
     skillsTitle: "ทักษะ",
     certificatesTitle: "ใบรับรอง",
     educationTitle: "การศึกษา",
@@ -252,6 +257,17 @@ export const jobs: Job[] = [
 ];
 
 export const projects: Project[] = [
+  {
+    initials: "PT",
+    domain: { en: "Personal project · E-commerce · 2026", th: "โปรเจกต์ส่วนตัว · ร้านค้าออนไลน์ · 2569" },
+    title: "petitethings.th Online Shop",
+    description: {
+      en: "Shop for vintage brand-name handkerchiefs with brand filters, LINE / Instagram ordering, and a back office where the seller uploads photos herself. Supabase with row-level security; tests run in CI.",
+      th: "เว็บร้านผ้าเช็ดหน้าวินเทจแบรนด์เนม กรองตามแบรนด์ได้ สั่งซื้อผ่าน LINE / Instagram และมีหลังร้านให้ผู้ขายอัปรูปเอง ใช้ Supabase พร้อม Row Level Security และมีเทสต์รันอัตโนมัติใน CI",
+    },
+    tags: ["Next.js", "TypeScript", "Supabase", "Playwright", "Vercel"],
+    links: { live: "https://petitethings-shop.vercel.app", code: "https://github.com/FrameWCRP79/petitethings-shop" },
+  },
   {
     initials: "BC",
     domain: { en: "Retail · 2026 – present", th: "ค้าปลีก · 2569 – ปัจจุบัน" },

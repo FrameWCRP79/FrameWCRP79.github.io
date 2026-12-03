@@ -62,6 +62,9 @@ nav .links a:hover,nav .links a:focus-visible{opacity:1;background:#ffffff22;out
 .proj .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--blue);color:#fff;font:700 16px var(--f-display),sans-serif}
 .proj p{margin:0;color:var(--mute)}
 .proj .chips{margin-top:auto;padding-top:6px}
+.proj-links{display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}
+.proj-links a{font-size:14px;font-weight:600;color:var(--blue-d);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.proj-links a:hover{border-color:var(--blue);background:var(--soft)}
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px 36px}
 .sk h3{font-size:16px;margin-bottom:10px;color:var(--blue-d)}
