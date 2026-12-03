@@ -72,8 +72,20 @@ export const ui = {
     skillsTitle: "Skills",
     certificatesTitle: "Certificates",
     educationTitle: "Education",
-    degree: "Bachelor of Information Science",
-    university: "School of Information Technology, Institute of Social Technology · Suranaree University of Technology · Graduated 2021",
+    education: [
+      {
+        title: "Bachelor of Information Science",
+        detail: "School of Information Technology, Institute of Social Technology · Suranaree University of Technology · Graduated 2021",
+      },
+      {
+        title: "Upper Secondary · Science–Mathematics Program",
+        detail: "Loei Anukul Witthaya School · Loei",
+      },
+      {
+        title: "Lower Secondary · Science–English Program",
+        detail: "Loei Pittayakom School · Loei",
+      },
+    ],
     contactTitle: "Let’s talk",
     contactLead: "Open to frontend roles and conversations about web projects. Thai (native) and English (working knowledge).",
     email: "Email",
@@ -118,8 +130,20 @@ export const ui = {
     skillsTitle: "ทักษะ",
     certificatesTitle: "ใบรับรอง",
     educationTitle: "การศึกษา",
-    degree: "ปริญญาตรี สาขาวิชาเทคโนโลยีสารสนเทศ",
-    university: "สำนักวิชาเทคโนโลยีสังคม มหาวิทยาลัยเทคโนโลยีสุรนารี · สำเร็จการศึกษาปี 2564",
+    education: [
+      {
+        title: "ปริญญาตรี สาขาวิชาเทคโนโลยีสารสนเทศ",
+        detail: "สำนักวิชาเทคโนโลยีสังคม มหาวิทยาลัยเทคโนโลยีสุรนารี · สำเร็จการศึกษาปี 2564",
+      },
+      {
+        title: "มัธยมศึกษาตอนปลาย · หลักสูตรวิทยาศาสตร์–คณิตศาสตร์",
+        detail: "โรงเรียนเลยอนุกูลวิทยา · จังหวัดเลย",
+      },
+      {
+        title: "มัธยมศึกษาตอนต้น · หลักสูตรวิทยาศาสตร์–ภาษาอังกฤษ",
+        detail: "โรงเรียนเลยพิทยาคม · จังหวัดเลย",
+      },
+    ],
     contactTitle: "ติดต่อพูดคุย",
     contactLead: "เปิดรับโอกาสงานสาย Frontend และพูดคุยเรื่องโปรเจกต์เว็บ ภาษาไทย (เจ้าของภาษา) และภาษาอังกฤษ (ระดับใช้งานได้)",
     email: "อีเมล",
