@@ -84,6 +84,7 @@ dialog img{display:block;width:100%;height:auto}
 dialog .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px 10px 16px;color:#2a1020;font-weight:600}
 dialog .bar button{min-width:44px;min-height:44px;border:0;border-radius:10px;background:#fdf0f4;font:600 15px var(--f-body),sans-serif;cursor:pointer;color:#2a1020}
 /* edu + contact */
+.edu-list{display:grid;gap:22px}
 .edu{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
 .edu .ico{width:58px;height:58px;border-radius:16px;background:var(--tang);display:grid;place-items:center;flex:none}
 .contact{background:var(--hero);color:#fff}
