@@ -8,8 +8,8 @@ const SITE = "https://framewcrp79.github.io";
 const LANGS: Lang[] = ["en", "th"];
 
 const extra = {
-  en: { summary: "Summary", languages: "Languages", languagesValue: "Thai (native), English (working knowledge)", portfolio: "Portfolio" },
-  th: { summary: "สรุปโปรไฟล์", languages: "ภาษา", languagesValue: "ไทย (เจ้าของภาษา), อังกฤษ (ระดับใช้งานได้)", portfolio: "พอร์ตโฟลิโอ" },
+  en: { summary: "Summary", languages: "Languages", languagesValue: "Thai (native) · English: working knowledge (reading and writing at work); currently improving with daily Duolingo practice, with a focus on speaking in 2027", portfolio: "Portfolio" },
+  th: { summary: "สรุปโปรไฟล์", languages: "ภาษา", languagesValue: "ไทย (เจ้าของภาษา) · อังกฤษ: ระดับใช้งานได้ (อ่านและเขียนในงาน) กำลังฝึกเพิ่มกับ Duolingo ทุกวัน และตั้งเป้าพัฒนาการพูดในปี 2570", portfolio: "พอร์ตโฟลิโอ" },
 } satisfies Record<Lang, unknown>;
 
 export function generateStaticParams() {
