@@ -293,6 +293,17 @@ export const projects: Project[] = [
     links: { live: "https://petitethings-shop.vercel.app", code: "https://github.com/FrameWCRP79/petitethings-shop" },
   },
   {
+    initials: "HG",
+    domain: { en: "Personal project · Fintech / everyday · 2026", th: "โปรเจกต์ส่วนตัว · การเงินในชีวิตประจำวัน · 2569" },
+    title: "HarnGan (หารกัน) — Bill Splitter",
+    description: {
+      en: "Installable web app (PWA) for splitting meals, trips and karaoke nights: four split modes (equal, by hours, by shares, exact), service charge + VAT, fewest-transfer settlement and PromptPay QR with the amount filled in. Money math in integer satang with unit tests; no backend — data stays on the device and friends get a read-only link.",
+      th: "เว็บแอป (PWA) สำหรับหารค่าข้าว ทริป และคาราโอเกะ หารได้ 4 แบบ (เท่ากัน / ตามชั่วโมง / ตามส่วน / ใส่ยอดเอง) คิดเซอร์วิสชาร์จและ VAT หักลบให้โอนน้อยครั้งที่สุด และสร้าง QR พร้อมเพย์ที่ใส่ยอดให้ คำนวณเงินเป็นสตางค์พร้อม unit test ไม่มี backend ข้อมูลอยู่ในเครื่อง เพื่อนเปิดดูยอดผ่านลิงก์ได้",
+    },
+    tags: ["Next.js", "TypeScript", "PWA", "PromptPay QR", "Vitest"],
+    links: { live: "https://framewcrp79.github.io/harngan/", code: "https://github.com/FrameWCRP79/harngan" },
+  },
+  {
     initials: "BC",
     domain: { en: "Retail · 2026 – present", th: "ค้าปลีก · 2569 – ปัจจุบัน" },
     title: "Big C Web Platform",
