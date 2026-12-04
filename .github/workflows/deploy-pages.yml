@@ -34,6 +34,11 @@ jobs:
         env:
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
           NEXT_PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
+      # Print /resume/en and /resume/th to PDF so the download button matches the site
+      - run: npx playwright install --with-deps chromium
+      - run: npm run pdf
+        env:
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: "portfolio 2/out"

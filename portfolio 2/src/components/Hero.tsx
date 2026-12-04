@@ -22,6 +22,9 @@ export function Hero() {
           <div className="btns">
             <a className="btn pri" href="#contact">{t.ctaContact}</a>
             <a className="btn sec" href="#experience">{t.ctaExperience}</a>
+            <a className="btn sec" href={asset(`/${t.resumeFile}`)} download={t.resumeFile}>
+              ⬇ {t.ctaResume}
+            </a>
             <a className="btn sec" href={contact.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
             <a className="btn sec" href={contact.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           </div>

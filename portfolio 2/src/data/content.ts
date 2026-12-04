@@ -53,6 +53,8 @@ export const ui = {
     lead: "4+ years building web applications across retail, banking, travel and corporate sectors — from enterprise investment tools at SCB to customer-facing platforms. Recently added hands-on ISO/IEC 27001 and cybersecurity consulting experience.",
     ctaContact: "Get in touch",
     ctaExperience: "View experience",
+    ctaResume: "Download résumé (PDF)",
+    resumeFile: "Watcharaporn_Pradidtaen_Resume_EN.pdf",
     aboutTitle: "About me",
     about: [
       "I’m a frontend engineer based in Bangkok. I build interfaces that real teams rely on every day — investment and transaction workflows for relationship managers at a leading Thai bank, booking and content journeys for a large travel platform, and now Big C’s web platform.",
@@ -111,6 +113,8 @@ export const ui = {
     lead: "ประสบการณ์พัฒนาเว็บแอปพลิเคชันกว่า 4 ปี ในธุรกิจค้าปลีก ธนาคาร ท่องเที่ยว และองค์กร ตั้งแต่ระบบงานลงทุนภายในของ SCB ไปจนถึงแพลตฟอร์มที่ให้บริการลูกค้าโดยตรง และล่าสุดมีประสบการณ์ทำงานจริงด้าน ISO/IEC 27001 และที่ปรึกษาความมั่นคงปลอดภัยไซเบอร์",
     ctaContact: "ติดต่อฉัน",
     ctaExperience: "ดูประสบการณ์",
+    ctaResume: "ดาวน์โหลดเรซูเม่ (PDF)",
+    resumeFile: "Watcharaporn_Pradidtaen_Resume_TH.pdf",
     aboutTitle: "เกี่ยวกับฉัน",
     about: [
       "ฉันเป็น Frontend Engineer อยู่ที่กรุงเทพฯ สร้างหน้าจอที่ทีมงานใช้งานจริงทุกวัน ทั้งระบบงานลงทุนและธุรกรรมสำหรับ Relationship Manager ของธนาคารชั้นนำ หน้าเนื้อหาและการจองของแพลตฟอร์มท่องเที่ยวขนาดใหญ่ และปัจจุบันคือเว็บแพลตฟอร์มของ Big C",
@@ -171,15 +175,21 @@ export const jobs: Job[] = [
     current: true,
     bullets: {
       en: [
-        "Develop and maintain frontend features for Big C’s customer-facing web platform built with Next.js.",
+        "Frontend developer on Big C’s customer-facing web platform (Next.js), in an AI-first team where all development is AI-assisted.",
+        "Worked on the delivery-address service gate of the Big C website.",
+        "Fixed frontend issues on Big C’s Opal frontend.",
+        "Learning the Big C website’s business flows to deliver features that fit how the business works.",
         "Contribute to the platform revamp from the legacy Pages Router to the Next.js App Router.",
       ],
       th: [
-        "พัฒนาและดูแลฟีเจอร์ฝั่ง Frontend ของเว็บแพลตฟอร์ม Big C ที่ให้บริการลูกค้า พัฒนาด้วย Next.js",
+        "นักพัฒนา Frontend ของเว็บแพลตฟอร์ม Big C ที่ให้บริการลูกค้า (Next.js) ในทีมที่ใช้ AI ช่วยพัฒนา 100%",
+        "พัฒนาส่วน service gate ที่อยู่จัดส่งของเว็บ Big C",
+        "แก้ไขปัญหาฝั่ง Frontend ของระบบ Opal ของ Big C",
+        "เรียนรู้ business flow ของเว็บ Big C เพื่อพัฒนาฟีเจอร์ให้ตรงกับการทำงานจริงของธุรกิจ",
         "ร่วมปรับปรุงแพลตฟอร์มจาก Pages Router เดิมไปสู่ Next.js App Router",
       ],
     },
-    tags: ["Next.js", "React", "TypeScript"],
+    tags: ["Next.js", "React", "TypeScript", "AI-assisted development"],
   },
   {
     title: "IT Consultant",
@@ -347,7 +357,9 @@ export const projects: Project[] = [
 export const skills: SkillGroup[] = [
   { heading: { en: "Frontend engineering", th: "Frontend" }, items: ["React.js", "Next.js", "TypeScript", "JavaScript (ES6+)", "Redux Toolkit", "Tailwind CSS", "styled-components", "Vue.js", "Angular", "PHP"] },
   { heading: { en: "Practices", th: "แนวทางการพัฒนา" }, items: { en: ["Responsive web design", "Component-based architecture", "API integration (REST, Axios)"], th: ["Responsive Web Design", "Component-based Architecture", "การเชื่อมต่อ API (REST, Axios)"] } },
-  { heading: { en: "Backend & data", th: "Backend และฐานข้อมูล" }, items: { en: ["REST API development", "Node.js (learning)", "MySQL"], th: ["พัฒนา REST API", "Node.js (กำลังเรียนรู้)", "MySQL"] } },
+  { heading: { en: "Backend & data", th: "Backend และฐานข้อมูล" }, items: { en: ["REST API development", "Node.js (learning)", "MySQL", "Supabase (Postgres + Row Level Security)"], th: ["พัฒนา REST API", "Node.js (กำลังเรียนรู้)", "MySQL", "Supabase (Postgres + Row Level Security)"] } },
+  { heading: { en: "Web platform", th: "ความสามารถของเว็บ (Web Platform)" }, items: { en: ["PWA (installable, offline-ready)", "Service Worker", "Geolocation API", "Web Share API"], th: ["PWA (ติดตั้งเป็นแอปได้ ใช้ออฟไลน์ได้)", "Service Worker", "Geolocation API", "Web Share API"] } },
+  { heading: { en: "Testing & CI/CD", th: "การทดสอบและ CI/CD" }, items: { en: ["Vitest (unit tests)", "Playwright (end-to-end tests)", "GitHub Actions (test, build, deploy)"], th: ["Vitest (Unit Test)", "Playwright (End-to-End Test)", "GitHub Actions (เทสต์ บิลด์ และ Deploy อัตโนมัติ)"] } },
   { heading: { en: "Security & compliance", th: "ความมั่นคงปลอดภัยและ Compliance" }, items: { en: ["ISO/IEC 27001:2022 (ISMS)", "Risk assessment & BIA", "NIST CSF 2.0", "Policy documentation"], th: ["ISO/IEC 27001:2022 (ISMS)", "ประเมินความเสี่ยงและ BIA", "NIST CSF 2.0", "จัดทำเอกสารนโยบาย"] } },
   { heading: { en: "Tools", th: "เครื่องมือ" }, items: ["Git", "Docker", "Postman", "Figma", "Jira", "Confluence"] },
   { heading: { en: "AI-assisted development", th: "ใช้ AI ช่วยพัฒนา" }, items: ["ChatGPT", "Claude", "Cursor AI"] },
