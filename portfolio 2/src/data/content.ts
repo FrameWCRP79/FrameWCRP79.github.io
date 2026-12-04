@@ -304,6 +304,17 @@ export const projects: Project[] = [
     links: { live: "https://framewcrp79.github.io/harngan/", code: "https://github.com/FrameWCRP79/harngan" },
   },
   {
+    initials: "TP",
+    domain: { en: "Personal project · Everyday tool · 2026", th: "โปรเจกต์ส่วนตัว · เครื่องมือในชีวิตประจำวัน · 2569" },
+    title: "TaakPha (ตากผ้าได้ไหม) — Laundry Forecast",
+    description: {
+      en: "PWA that tells you when laundry will dry, from the live hourly forecast for your location: scores each hour on vapour pressure deficit, wind, sun and rain chance, finds the best window for clothes, bedding, toys or shoes, warns before rain and on high PM2.5, and tracks clothes already hung out. Calls the Open-Meteo APIs straight from the browser — no backend; pure, unit-tested drying model.",
+      th: "เว็บแอป (PWA) บอกช่วงเวลาตากผ้าที่แห้งเร็วที่สุดจากพยากรณ์จริงรายชั่วโมงตามตำแหน่ง คิดคะแนนจากความแห้งของอากาศ ลม แดด และโอกาสฝน หาช่วงที่เหมาะกับเสื้อผ้า ผ้าห่ม ตุ๊กตา หรือรองเท้า เตือนก่อนฝนและเมื่อฝุ่น PM2.5 สูง และติดตามผ้าที่ตากอยู่ เรียก API ของ Open-Meteo จากเบราว์เซอร์ตรง ไม่มี backend โมเดลคำนวณมี unit test",
+    },
+    tags: ["Next.js", "TypeScript", "REST API", "PWA", "Vitest"],
+    links: { live: "https://framewcrp79.github.io/taakpha/", code: "https://github.com/FrameWCRP79/taakpha" },
+  },
+  {
     initials: "BC",
     domain: { en: "Retail · 2026 – present", th: "ค้าปลีก · 2569 – ปัจจุบัน" },
     title: "Big C Web Platform",
